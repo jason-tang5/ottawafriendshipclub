@@ -41,6 +41,13 @@
       "schedule": "Weekly (Thursdays 7:30-9:00pm), in Barrhaven",
       "status": "active",
       "body": "Our Dance Fitness Group combines enjoyable music, rhythmic dance movements, and aerobic exercise to promote physical fitness, flexibility, coordination, and overall well-being. Designed particularly for middle-aged and older adults, the program provides a fun, friendly, and supportive environment where participants can stay active, relieve stress, and make new friends. Everyone is welcome, regardless of dance experience or fitness level."
+    },
+    {
+      "name": "Aerobics Group",
+      "nameZh": "健身操队",
+      "schedule": "Weekly, September-June, in Barrhaven",
+      "status": "active",
+      "body": "Our Aerobics Group promotes healthy and active aging through rhythmic aerobic exercises, stretching, and muscle-strengthening activities. Designed particularly for middle-aged and older adults, the program helps improve cardiovascular fitness, endurance, flexibility, and overall physical and mental well-being. Participants can exercise at their own pace while enjoying a friendly and supportive social environment."
     }
   ]
 }
